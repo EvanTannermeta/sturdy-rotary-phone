@@ -1,6 +1,5 @@
 -- RoChessUI/init.lua
--- Replace BASE with your repo raw URL.
-local BASE = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/RoChessUI/"
+local BASE = "https://raw.githubusercontent.com/EvanTannermeta/sturdy-rotary-phone/main/"
 
 local function fetch(path)
     local url = BASE .. path .. ".lua"
